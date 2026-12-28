@@ -1,0 +1,129 @@
+order_id,customer_id,product_name,category,quantity,unit_price,currency,order_date,region,city,payment_method,status
+ORD-4201,CUST-00279,Basmati Rice 5kg,Groceries & Essentials,1,860.6,NPR,2024-11-09,Bagmati,Kathmandu,Cash on Delivery,Completed
+ORD-4202,CUST-00779,Herbal Face Wash,Beauty & Personal Care,1,362.74,NPR,2025-03-25,Lumbini,Dang,eSewa,Completed
+ORD-4203,CUST-00848,Herbal Face Wash,Beauty & Personal Care,1,345.96,NPR,2025-03-31,Bagmati,Bhaktapur,Khalti,Completed
+ORD-4204,CUST-00239,Unisex Hoodie,Fashion,2,1695.6,NPR,2024-11-26,Bagmati,Bhaktapur,Cash on Delivery,Completed
+ORD-4205,CUST-00028,Ghee 1L,Groceries & Essentials,2,908.0,NPR,2025-05-08,Lumbini,Butwal,Cash on Delivery,Completed
+ORD-4206,CUST-00253,Steel Water Bottle,Kitchen & Home,1,440.0,NPR,2025-05-28,Madhesh,Janakpur,eSewa,Completed
+ORD-4207,CUST-00511,Men's Cotton T-Shirt,Fashion,1,680.19,NPR,2025-06-15,Bagmati,Kathmandu,Cash on Delivery,Completed
+ORD-4208,CUST-00464,Ceramic Mug Set (4pc),Kitchen & Home,2,882.93,NPR,2025-03-19,Lumbini,Dang,Cash on Delivery,Completed
+ORD-4209,CUST-00752,Electric Trimmer,Beauty & Personal Care,3,1637.0,NPR,2025-04-13,Lumbini,Dang,eSewa,Completed
+ORD-4210,CUST-00514,Basmati Rice 5kg,Groceries & Essentials,2,855.0,NPR,2024-10-14,Madhesh,Birgunj,eSewa,Completed
+ORD-4211,CUST-00807,Tea Leaves 500g,Groceries & Essentials,1,398.59,NPR,2025-03-28,Bagmati,Kathmandu,Cash on Delivery,Completed
+ORD-4212,CUST-00140,Pressure Cooker 5L,Kitchen & Home,4,2617.34,NPR,2025-02-01,Gandaki,Pokhara,eSewa,Completed
+ORD-4213,CUST-00090,Men's Cotton T-Shirt,Fashion,1,630.54,NPR,2025-08-01,Koshi,Itahari,Cash on Delivery,Completed
+ORD-4214,CUST-00832,Wireless Earphones,Mobile & Accessories,1,1441.31,NPR,2025-07-21,Lumbini,Nepalgunj,Cash on Delivery,Completed
+ORD-4215,CUST-00676,Dhaka Topi,Fashion,1,574.37,NPR,2025-07-18,Gandaki,Pokhara,Khalti,Completed
+ORD-4216,CUST-00573,Ayurvedic Hair Oil,Beauty & Personal Care,1,308.34,NPR,2025-09-10,Lumbini,Nepalgunj,eSewa,Completed
+ORD-4217,CUST-00325,Basmati Rice 5kg,Groceries & Essentials,1,891.0,NPR,2024-10-27,Bagmati,Bhaktapur,Cash on Delivery,Completed
+ORD-4218,CUST-00400,Bluetooth Neckband,Mobile & Accessories,1,1161.94,NPR,2024-12-14,Bagmati,Lalitpur,eSewa,Completed
+ORD-4219,CUST-00659,Power Bank 10000mAh,Mobile & Accessories,1,2141.45,NPR,2025-06-20,Madhesh,Birgunj,Cash on Delivery,Completed
+ORD-4220,CUST-00848,Men's Formal Shirt,Fashion,1,1165.27,NPR,2025-01-15,Bagmati,Lalitpur,Cash on Delivery,Completed
+ORD-4221,CUST-00706,Herbal Face Wash,Beauty & Personal Care,1,364.92,NPR,2024-11-20,Gandaki,Baglung,Cash on Delivery,Completed
+ORD-4222,CUST-00519,Ayurvedic Hair Oil,Beauty & Personal Care,1,285.0,NPR,2025-05-22,Gandaki,Baglung,Cash on Delivery,Completed
+ORD-4223,CUST-00271,Non-Stick Fry Pan,Kitchen & Home,1,1309.34,NPR,2025-03-07,Bagmati,Hetauda,eSewa,Completed
+ORD-4224,CUST-00826,Dhaka Topi,Fashion,1,560.77,NPR,2025-04-20,Gandaki,Pokhara,eSewa,Completed
+ORD-4225,CUST-00262,Non-Stick Fry Pan,Kitchen & Home,1,1282.19,NPR,2025-07-29,Madhesh,Janakpur,Bank Transfer,Completed
+ORD-4226,CUST-00718,Steel Water Bottle,Kitchen & Home,1,422.43,NPR,2024-12-08,Lumbini,Butwal,Cash on Delivery,Completed
+ORD-4227,CUST-00532,Tempered Glass Screen Protector,Mobile & Accessories,1,193.3,NPR,2024-10-12,Gandaki,Baglung,Cash on Delivery,Completed
+ORD-4228,CUST-00499,USB-C Fast Charger,Mobile & Accessories,2,832.37,NPR,2025-08-11,Bagmati,Kathmandu,Khalti,Completed
+ORD-4229,CUST-00490,Instant Noodles (Pack of 12),Groceries & Essentials,1,465.78,NPR,2025-06-18,Bagmati,Bhaktapur,eSewa,Completed
+ORD-4230,CUST-00454,Bluetooth Neckband,Mobile & Accessories,3,1389.57,NPR,2024-11-19,Bagmati,Hetauda,Cash on Delivery,Completed
+ORD-4231,CUST-00155,Pressure Cooker 5L,Kitchen & Home,4,2780.0,NPR,2025-01-15,Gandaki,Pokhara,Khalti,Completed
+ORD-4232,CUST-00262,Mobile Cover,Mobile & Accessories,2,338.45,NPR,2025-08-19,Bagmati,Kathmandu,IME Pay,Returned
+ORD-4233,CUST-00257,Ayurvedic Hair Oil,Beauty & Personal Care,1,316.26,NPR,2025-09-23,Bagmati,Bhaktapur,Cash on Delivery,Completed
+ORD-4234,CUST-00526,Wireless Earphones,Mobile & Accessories,1,1424.81,NPR,2025-07-23,Bagmati,Hetauda,Cash on Delivery,Completed
+ORD-4235,CUST-00662,Mobile Cover,Mobile & Accessories,2,333.0,NPR,2025-01-28,Lumbini,Nepalgunj,Cash on Delivery,Completed
+ORD-4236,CUST-00837,Pressure Cooker 5L,Kitchen & Home,2,2722.63,NPR,2025-05-14,Bagmati,Hetauda,Cash on Delivery,Completed
+ORD-4237,CUST-00157,Tea Leaves 500g,Groceries & Essentials,1,388.78,NPR,2025-08-29,Lumbini,Nepalgunj,Khalti,Completed
+ORD-4238,CUST-00532,Pressure Cooker 5L,Kitchen & Home,1,3101.96,NPR,2024-12-20,Bagmati,Bhaktapur,Cash on Delivery,Cancelled
+ORD-4239,CUST-00392,Instant Noodles (Pack of 12),Groceries & Essentials,1,506.37,NPR,2024-10-06,Bagmati,Hetauda,Khalti,Completed
+ORD-4240,CUST-00472,Basmati Rice 5kg,Groceries & Essentials,1,841.0,NPR,2025-07-14,Lumbini,Dang,Cash on Delivery,Completed
+ORD-4241,CUST-00155,Herbal Face Wash,Beauty & Personal Care,1,373.59,NPR,2024-10-11,Bagmati,Kathmandu,Khalti,Completed
+ORD-4242,CUST-00840,Power Bank 10000mAh,Mobile & Accessories,1,2242.96,NPR,2025-02-17,Lumbini,Butwal,Khalti,Returned
+ORD-4243,CUST-00267,Pressure Cooker 5L,Kitchen & Home,1,2999.0,NPR,2025-02-25,Gandaki,Baglung,Cash on Delivery,Completed
+ORD-4244,CUST-00532,Instant Noodles (Pack of 12),Groceries & Essentials,1,485.62,NPR,2024-11-14,Koshi,Dharan,eSewa,Completed
+ORD-4245,CUST-00246,Electric Kettle,Kitchen & Home,1,1749.73,NPR,2025-05-09,Bagmati,Kathmandu,eSewa,Completed
+ORD-4246,CUST-00848,Power Bank 10000mAh,Mobile & Accessories,1,1994.87,NPR,,Madhesh,Janakpur,eSewa,Completed
+ORD-4247,CUST-00241,Ayurvedic Hair Oil,Beauty & Personal Care,1,310.8,NPR,2024-12-01,Bagmati,Kathmandu,eSewa,Completed
+ORD-4248,CUST-00012,Non-Stick Fry Pan,Kitchen & Home,1,1435.0,NPR,2025-04-01,Bagmati,Kathmandu,Cash on Delivery,Completed
+ORD-4249,CUST-00744,Hair Dryer,Beauty & Personal Care,1,1605.17,NPR,2024-12-11,Bagmati,Kathmandu,IME Pay,Completed
+ORD-4250,CUST-00533,Pressure Cooker 5L,Kitchen & Home,1,3062.37,NPR,2025-03-17,Madhesh,Janakpur,Cash on Delivery,Completed
+ORD-4251,CUST-00582,Men's Formal Shirt,Fashion,4,1184.67,NPR,2024-12-15,Bagmati,Kathmandu,IME Pay,Returned
+ORD-4252,CUST-00519,Men's Formal Shirt,Fashion,1,1270.46,NPR,2025-02-27,Gandaki,Pokhara,eSewa,Completed
+ORD-4253,CUST-00155,Tea Leaves 500g,Groceries & Essentials,1,384.24,NPR,2025-08-28,Lumbini,Nepalgunj,Cash on Delivery,Completed
+ORD-4254,CUST-00051,Men's Formal Shirt,Fashion,1,1165.45,NPR,2025-01-24,Koshi,Itahari,Khalti,Completed
+ORD-4255,CUST-00053,Bluetooth Neckband,Mobile & Accessories,2,1299.47,NPR,2025-06-04,Bagmati,Hetauda,IME Pay,Completed
+ORD-4256,CUST-00187,Instant Noodles (Pack of 12),Groceries & Essentials,1,468.0,NPR,2025-08-03,Koshi,Itahari,Cash on Delivery,Returned
+ORD-4257,CUST-00391,Dhaka Topi,Fashion,2,534.94,NPR,,Bagmati,Bhaktapur,Khalti,Cancelled
+ORD-4258,CUST-00718,Instant Noodles (Pack of 12),Groceries & Essentials,1,490.48,NPR,2025-09-07,Gandaki,Pokhara,IME Pay,Completed
+ORD-4259,CUST-00250,Tea Leaves 500g,Groceries & Essentials,2,398.0,NPR,,Gandaki,Pokhara,Cash on Delivery,Returned
+ORD-4260,CUST-00155,Men's Cotton T-Shirt,Fashion,1,740.23,NPR,2025-09-05,Gandaki,Pokhara,Cash on Delivery,Completed
+ORD-4261,CUST-00490,Power Bank 10000mAh,Mobile & Accessories,1,2133.27,NPR,2024-12-08,Lumbini,Nepalgunj,Cash on Delivery,Completed
+ORD-4262,CUST-00054,Tea Leaves 500g,Groceries & Essentials,1,353.0,NPR,2025-09-25,Bagmati,Lalitpur,eSewa,Completed
+ORD-4263,CUST-00476,Ayurvedic Hair Oil,Beauty & Personal Care,1,323.0,NPR,2025-03-29,Lumbini,Butwal,Khalti,Completed
+ORD-4264,CUST-00413,Dhaka Topi,Fashion,1,553.52,NPR,2025-01-09,Bagmati,Kathmandu,Khalti,Completed
+ORD-4265,CUST-00037,Wireless Earphones,Mobile & Accessories,1,1605.24,NPR,2025-01-28,Bagmati,Lalitpur,eSewa,Completed
+ORD-4266,CUST-00251,Hair Dryer,Beauty & Personal Care,1,1581.72,NPR,2025-06-01,Koshi,Biratnagar,IME Pay,Completed
+ORD-4267,CUST-00844,Power Bank 10000mAh,Mobile & Accessories,1,2087.0,NPR,2025-03-01,Bagmati,Lalitpur,Cash on Delivery,Completed
+ORD-4268,CUST-00749,Cotton Bedsheet Set,Kitchen & Home,1,1572.76,NPR,2025-01-23,Lumbini,Dang,Cash on Delivery,Completed
+ORD-4269,CUST-00012,Instant Noodles (Pack of 12),Groceries & Essentials,1,501.43,NPR,2025-05-02,Bagmati,Hetauda,Cash on Delivery,Completed
+ORD-4270,CUST-00812,Ghee 1L,Groceries & Essentials,1,1007.8,NPR,2025-04-18,Bagmati,Bhaktapur,Cash on Delivery,Completed
+ORD-4271,CUST-00187,Unisex Hoodie,Fashion,1,1506.15,NPR,2025-06-11,Lumbini,Butwal,Khalti,Completed
+ORD-4272,CUST-00188,Instant Noodles (Pack of 12),Groceries & Essentials,1,436.53,NPR,2025-05-04,Bagmati,Lalitpur,eSewa,Completed
+ORD-4273,CUST-00533,Women's Kurta Set,Fashion,1,1836.51,NPR,2024-11-25,Bagmati,Bhaktapur,Cash on Delivery,Completed
+ORD-4274,CUST-00595,Steel Water Bottle,Kitchen & Home,1,432.0,NPR,2025-05-14,Madhesh,Janakpur,eSewa,Completed
+ORD-4275,CUST-00692,Hair Dryer,Beauty & Personal Care,1,1379.72,NPR,,Bagmati,Bhaktapur,Cash on Delivery,Completed
+ORD-4276,CUST-00035,Wireless Earphones,Mobile & Accessories,1,1432.78,NPR,2025-05-08,Gandaki,Baglung,eSewa,Completed
+ORD-4277,CUST-00525,Men's Formal Shirt,Fashion,1,1217.82,NPR,2025-04-26,Bagmati,Hetauda,eSewa,Completed
+ORD-4278,CUST-00227,Bluetooth Neckband,Mobile & Accessories,1,1182.93,NPR,2024-11-24,Gandaki,Baglung,eSewa,Completed
+ORD-4279,CUST-00285,Electric Kettle,Kitchen & Home,1,1723.61,NPR,2025-05-08,Lumbini,Butwal,IME Pay,Completed
+ORD-4280,CUST-00082,Unisex Hoodie,Fashion,1,1601.94,NPR,2025-08-04,Bagmati,Bhaktapur,eSewa,Completed
+ORD-4281,CUST-00031,Dhaka Topi,Fashion,1,553.75,NPR,2024-12-07,Bagmati,Lalitpur,Cash on Delivery,Completed
+ORD-4282,CUST-00676,Dhaka Topi,Fashion,1,558.57,NPR,2025-09-07,Lumbini,Dang,Khalti,Completed
+ORD-4283,CUST-00848,Steel Water Bottle,Kitchen & Home,1,462.0,NPR,2025-05-16,Madhesh,Birgunj,Khalti,Completed
+ORD-4284,CUST-00447,Power Bank 10000mAh,Mobile & Accessories,1,2244.35,NPR,2025-01-12,Bagmati,Lalitpur,Cash on Delivery,Completed
+ORD-4285,CUST-00717,Unisex Hoodie,Fashion,2,1690.04,NPR,2025-05-17,Lumbini,Dang,eSewa,Completed
+ORD-4286,CUST-00241,Men's Formal Shirt,Fashion,1,1389.59,NPR,2025-05-25,Koshi,Biratnagar,Bank Transfer,Completed
+ORD-4287,CUST-00533,USB-C Fast Charger,Mobile & Accessories,2,867.58,NPR,2025-05-20,Bagmati,Lalitpur,Bank Transfer,Completed
+ORD-4288,CUST-00728,Unisex Hoodie,Fashion,2,1629.27,NPR,2024-11-01,Bagmati,Kathmandu,eSewa,Completed
+ORD-4289,CUST-00406,Bluetooth Neckband,Mobile & Accessories,1,1293.05,NPR,2024-12-11,Koshi,Itahari,eSewa,Completed
+ORD-4290,CUST-00048,USB-C Fast Charger,Mobile & Accessories,1,923.58,NPR,2024-10-26,Madhesh,Birgunj,Khalti,Completed
+ORD-4291,CUST-00779,Ghee 1L,Groceries & Essentials,1,902.79,NPR,2025-09-24,Madhesh,Janakpur,eSewa,Completed
+ORD-4292,CUST-00736,Women's Kurta Set,Fashion,1,1747.47,NPR,2025-07-29,Bagmati,Lalitpur,Cash on Delivery,Completed
+ORD-4293,CUST-00681,Wireless Earphones,Mobile & Accessories,1,1462.0,NPR,2025-08-02,Bagmati,Kathmandu,IME Pay,Completed
+ORD-4294,CUST-00194,Bluetooth Neckband,Mobile & Accessories,1,1358.89,NPR,,Gandaki,Baglung,Cash on Delivery,Completed
+ORD-4295,CUST-00542,Instant Noodles (Pack of 12),Groceries & Essentials,2,455.19,NPR,2025-04-17,Madhesh,Janakpur,Cash on Delivery,Completed
+ORD-4296,CUST-00468,Men's Formal Shirt,Fashion,1,1303.58,NPR,2025-09-16,Bagmati,Hetauda,Khalti,Completed
+ORD-4297,CUST-00738,Men's Formal Shirt,Fashion,1,1377.94,NPR,2025-09-30,Bagmati,Hetauda,Cash on Delivery,Completed
+ORD-4298,CUST-00686,Non-Stick Fry Pan,Kitchen & Home,1,1443.51,NPR,2025-09-12,Lumbini,Dang,eSewa,Completed
+ORD-4299,CUST-00138,Men's Cotton T-Shirt,Fashion,3,720.0,NPR,2025-09-18,Bagmati,Hetauda,Cash on Delivery,Completed
+ORD-4300,CUST-00499,Women's Kurta Set,Fashion,1,1850.41,NPR,2024-11-06,Bagmati,Kathmandu,Khalti,Completed
+ORD-4301,CUST-00479,Wireless Earphones,Mobile & Accessories,1,1411.44,NPR,2025-01-17,Gandaki,Pokhara,Cash on Delivery,Completed
+ORD-4302,CUST-00732,Wireless Earphones,Mobile & Accessories,1,1445.0,NPR,2025-04-17,Bagmati,Bhaktapur,Cash on Delivery,Completed
+ORD-4303,CUST-00479,Unisex Hoodie,Fashion,4,1593.0,NPR,2025-07-19,Lumbini,Dang,eSewa,Completed
+ORD-4304,CUST-00483,Tea Leaves 500g,Groceries & Essentials,1,421.0,NPR,2024-12-10,Lumbini,Nepalgunj,IME Pay,Completed
+ORD-4305,CUST-00391,Tea Leaves 500g,Groceries & Essentials,1,356.0,NPR,2024-12-13,Bagmati,Lalitpur,Cash on Delivery,Completed
+ORD-4306,CUST-00262,Herbal Face Wash,Beauty & Personal Care,1,366.09,NPR,2025-02-14,Bagmati,Hetauda,eSewa,Completed
+ORD-4307,CUST-00724,Men's Cotton T-Shirt,Fashion,1,642.57,NPR,,Bagmati,Kathmandu,Cash on Delivery,Completed
+ORD-4308,CUST-00786,Wireless Earphones,Mobile & Accessories,1,1436.25,NPR,2025-08-21,Bagmati,Hetauda,Khalti,Returned
+ORD-4309,CUST-00451,Electric Trimmer,Beauty & Personal Care,1,1530.49,NPR,2025-06-01,Bagmati,Hetauda,Khalti,Completed
+ORD-4310,CUST-00325,Cotton Bedsheet Set,Kitchen & Home,2,1462.0,NPR,2024-11-28,Bagmati,Lalitpur,eSewa,Completed
+ORD-4311,CUST-00736,Hair Dryer,Beauty & Personal Care,1,1343.61,NPR,2025-02-12,Bagmati,Bhaktapur,Cash on Delivery,Completed
+ORD-4312,CUST-00523,Ceramic Mug Set (4pc),Kitchen & Home,2,904.02,NPR,2025-06-08,Bagmati,Lalitpur,eSewa,Completed
+ORD-4313,CUST-00662,Electric Kettle,Kitchen & Home,1,1695.0,NPR,2025-08-01,Madhesh,Janakpur,IME Pay,Completed
+ORD-4314,CUST-00837,Tempered Glass Screen Protector,Mobile & Accessories,1,197.34,NPR,2025-05-07,Koshi,Dharan,Khalti,Completed
+ORD-4315,CUST-00532,Ayurvedic Hair Oil,Beauty & Personal Care,1,288.15,NPR,2024-11-17,Bagmati,Hetauda,Cash on Delivery,Completed
+ORD-4316,CUST-00332,Women's Kurta Set,Fashion,4,1999.95,NPR,2025-07-24,Madhesh,Janakpur,Cash on Delivery,Completed
+ORD-4317,CUST-00470,Electric Trimmer,Beauty & Personal Care,1,1670.25,NPR,2025-08-28,Bagmati,Bhaktapur,Cash on Delivery,Completed
+ORD-4318,CUST-00718,Electric Trimmer,Beauty & Personal Care,1,1594.86,NPR,2024-11-15,Bagmati,Hetauda,Cash on Delivery,Completed
+ORD-4319,CUST-00113,Instant Noodles (Pack of 12),Groceries & Essentials,1,514.65,NPR,2024-12-25,Koshi,Dharan,eSewa,Completed
+ORD-4320,CUST-00015,Power Bank 10000mAh,Mobile & Accessories,3,2231.0,NPR,2025-01-14,Bagmati,Bhaktapur,Cash on Delivery,Returned
+ORD-4321,CUST-00632,Basmati Rice 5kg,Groceries & Essentials,1,897.07,NPR,2024-12-23,Bagmati,Kathmandu,Cash on Delivery,Completed
+ORD-4322,CUST-00576,Hair Dryer,Beauty & Personal Care,1,1375.0,NPR,2025-09-11,Bagmati,Lalitpur,Cash on Delivery,Completed
+ORD-4323,CUST-00548,Unisex Hoodie,Fashion,2,1443.33,NPR,2025-08-13,Gandaki,Pokhara,eSewa,Completed
+ORD-4324,CUST-00811,Ghee 1L,Groceries & Essentials,1,906.0,NPR,2025-08-02,Lumbini,Nepalgunj,eSewa,Completed
+ORD-4325,CUST-00200,Ceramic Mug Set (4pc),Kitchen & Home,1,844.77,NPR,2025-01-04,Gandaki,Pokhara,Khalti,Completed
+ORD-4326,CUST-00223,Steel Water Bottle,Kitchen & Home,1,417.0,NPR,2025-01-30,Koshi,Biratnagar,Khalti,Completed
+ORD-4327,CUST-00250,Tea Leaves 500g,Groceries & Essentials,1,395.01,NPR,2025-04-25,Bagmati,Bhaktapur,eSewa,Completed
+ORD-4328,CUST-00338,Bluetooth Neckband,Mobile & Accessories,1,1377.0,NPR,2025-02-02,Koshi,Itahari,eSewa,Completed
