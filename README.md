@@ -18,12 +18,12 @@ An end-to-end data analytics project that cleans a messy order export and analyz
 ```
 ecommerce-sales-analytics/
 ├── data/
-│   ├── raw/          # Original Excel export
-│   └── cleaned/      # Cleaned CSV files
-├── notebooks/        # 01 to 05, run in order
-├── sql/              # Model, queries, loader
-├── reports/          # Business report (HTML, PDF)
-├── images/           # Charts
+│   ├── raw/          
+│   └── cleaned/      
+├── notebooks/        
+├── sql/              
+├── reports/          
+├── images/           
 ├── README.md
 └── requirements.txt
 ```
