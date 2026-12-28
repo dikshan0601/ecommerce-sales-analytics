@@ -73,17 +73,6 @@ ecommerce-sales-analytics/
 ![Payment methods](images/payment_methods.png)
 
 
-## 🚀 Getting Started
-```bash
-git clone https://github.com/dikshan0601/ecommerce-sales-analytics.git
-cd ecommerce-sales-analytics
-python -m venv venv
-venv\Scripts\activate          # macOS/Linux: source venv/bin/activate
-pip install -r requirements.txt
-jupyter notebook               # run notebooks 01 to 05 in order
-python sql/load_sqlite.py      # run from the project root
-```
-
 ## 📉 Tableau Dashboards
 See the [dashboard build guide](tableau/DASHBOARD_GUIDE.md).
 
