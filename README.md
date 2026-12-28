@@ -79,7 +79,7 @@ ecommerce-sales-analytics/
 **Summary:** Cash on Delivery is the most used method (38.9%), followed by eSewa (25.9%) and Khalti (19.8%).
 
 
-```
+
 
 ## 📄 Business Report
 [PDF](reports/business_report.pdf) · [HTML](reports/business_report.html)
