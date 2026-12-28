@@ -91,6 +91,9 @@ See the [dashboard build guide](tableau/DASHBOARD_GUIDE.md).
 [PDF](reports/business_report.pdf) · [HTML](reports/business_report.html)
 
 ## 👤 Author
-**Dikshan Limbu**---
-GitHub: [@dikshan0601](https://github.com/dikshan0601)---
-Emial Adress: [limbudikshan123@gmail.com]
+
+**Dikshan Limbu**
+
+GitHub: [@dikshan0601](https://github.com/dikshan0601)
+
+Email: [limbudikshan123@gmail.com](mailto:limbudikshan123@gmail.com)
