@@ -15,6 +15,32 @@ An end-to-end data analytics project that cleans a messy order export and analyz
 - [Business Report](#-business-report)
 - [Author](#-author)
 
+## 📁 Project Structure
+```
+ecommerce-sales-analytics/
+├── data/
+│   ├── raw/          # Original Excel export
+│   └── cleaned/      # Cleaned CSV files
+├── notebooks/        # 01 to 05, run in order
+├── sql/              # Model, queries, loader
+├── tableau/          # Dashboard build guide
+├── reports/          # Business report (HTML, PDF)
+├── images/           # Charts
+├── README.md
+└── requirements.txt
+```
+
+## 🛠 Tools & Technologies
+| Category | Tools |
+|---|---|
+| Programming | Python |
+| Data manipulation | Pandas, NumPy |
+| Visualization | Matplotlib, Seaborn |
+| Database | SQL (SQLite) |
+| BI tool | Tableau |
+| Environment | Jupyter Notebook, VS Code |
+
+
 ## 📌 Project Overview
 3,492 raw rows became **3,200 clean orders** from 654 customers (25 products, 5 categories, 5 regions), October 2024 to September 2025.
 
@@ -46,30 +72,6 @@ An end-to-end data analytics project that cleans a messy order export and analyz
 ### Payment methods
 ![Payment methods](images/payment_methods.png)
 
-## 📁 Project Structure
-```
-ecommerce-sales-analytics/
-├── data/
-│   ├── raw/          # Original Excel export
-│   └── cleaned/      # Cleaned CSV files
-├── notebooks/        # 01 to 05, run in order
-├── sql/              # Model, queries, loader
-├── tableau/          # Dashboard build guide
-├── reports/          # Business report (HTML, PDF)
-├── images/           # Charts
-├── README.md
-└── requirements.txt
-```
-
-## 🛠 Tools & Technologies
-| Category | Tools |
-|---|---|
-| Programming | Python |
-| Data manipulation | Pandas, NumPy |
-| Visualization | Matplotlib, Seaborn |
-| Database | SQL (SQLite) |
-| BI tool | Tableau |
-| Environment | Jupyter Notebook, VS Code |
 
 ## 🚀 Getting Started
 ```bash
@@ -91,3 +93,4 @@ See the [dashboard build guide](tableau/DASHBOARD_GUIDE.md).
 ## 👤 Author
 **Dikshan Limbu**
 GitHub: [@dikshan0601](https://github.com/dikshan0601)
+Emial Adress: [limbudikshan123@gmail.com]
